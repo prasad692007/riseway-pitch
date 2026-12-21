@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prasad Kumar Panda | Creative & Event Media</title>
+<meta name="description" content="Prasad Kumar Panda — personal pitch for Riseway Studio: creative, events and media.">
+<style>
+:root{--bg:#101010;--panel:#191919;--muted:#aaa;--text:#f5f3ef;--accent:#ff6b35;--line:#303030;--sub:#c8c5bf;--on:#17110e;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#faf8f4;--panel:#fff;--muted:#6b665f;--text:#1a1714;--line:#e3ded6;--sub:#4a453f;color-scheme:light}}
+:root[data-theme="dark"]{--bg:#101010;--panel:#191919;--muted:#aaa;--text:#f5f3ef;--line:#303030;--sub:#c8c5bf}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif;line-height:1.5}
+main{max-width:960px;margin:auto;padding:28px 22px 64px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:12px 0 46px;font-size:13px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}
+.dot{display:inline-block;width:8px;height:8px;background:var(--accent);border-radius:50%;margin-right:8px}
+.hero{padding:44px 0 54px;border-bottom:1px solid var(--line)}
+.eyebrow{color:var(--accent);font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+h1{font-size:clamp(48px,9vw,88px);line-height:.96;letter-spacing:-.065em;margin:18px 0 20px;max-width:760px}
+.hero p{font-size:clamp(17px,2.5vw,21px);color:var(--sub);max-width:610px;margin:0}
+.tags{display:flex;gap:9px;flex-wrap:wrap;margin-top:28px}
+.tag{border:1px solid var(--line);border-radius:99px;padding:8px 13px;font-size:12px;background:none;color:var(--text);font-family:inherit}
+.cta{display:inline-block;margin-top:28px;background:var(--accent);color:var(--on);font-weight:700;padding:12px 20px;border-radius:99px;text-decoration:none;font-size:14px}
+section{padding:42px 0;border-bottom:1px solid var(--line)}
+h2{font-size:12px;letter-spacing:.17em;text-transform:uppercase;color:var(--accent);margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:22px;min-height:145px;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:var(--accent)}
+.card h3{font-size:21px;margin:0 0 8px}.card p{color:var(--muted);margin:0;font-size:15px}
+.number{font-size:12px;color:var(--accent);letter-spacing:.12em;margin-bottom:16px}
+.pods{display:flex;gap:12px;flex-wrap:wrap}
+.pod{flex:1;min-width:220px;padding:20px;border-radius:14px;background:var(--panel);border:1px solid var(--line);cursor:pointer;text-align:left;color:var(--text);font-family:inherit;font-size:inherit}
+.pod:hover,.pod.on{border-color:var(--accent)}
+.pod strong{display:block;font-size:18px;margin-bottom:5px}.pod span{color:var(--muted);font-size:14px}
+.callout{background:var(--accent);color:var(--on);padding:26px;border-radius:16px}
+.callout h2{color:#30180e;margin-bottom:12px}
+.callout p{font-size:clamp(19px,3vw,27px);font-weight:700;line-height:1.25;margin:0;max-width:720px}
+.bar{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.filters{display:flex;gap:8px}.filters button{cursor:pointer}.filters .on{background:var(--accent);color:var(--on);border-color:var(--accent)}
+.drop{border:2px dashed var(--line);border-radius:15px;padding:26px;text-align:center;color:var(--muted);font-size:14px;margin-bottom:16px;cursor:pointer}
+.drop.over,.drop:hover{border-color:var(--accent);color:var(--text)}
+.drop b{color:var(--accent)}
+.note{font-size:12px;color:var(--muted);margin:8px 0 0}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.item{position:relative;aspect-ratio:1;border-radius:14px;overflow:hidden;background:var(--panel);border:1px solid var(--line);cursor:pointer;padding:0}
+.item img,.item video{width:100%;height:100%;object-fit:cover;display:block}
+.item .badge{position:absolute;left:8px;top:8px;background:rgba(0,0,0,.65);color:#fff;font-size:11px;padding:3px 8px;border-radius:99px}
+.item .del{position:absolute;right:8px;top:8px;background:rgba(0,0,0,.65);color:#fff;border:0;border-radius:50%;width:28px;height:28px;cursor:pointer;font-size:14px}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:34px;border:1px solid var(--line);border-radius:14px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;z-index:50;padding:20px}
+#lb.open{display:flex}#lb img,#lb video{max-width:100%;max-height:86vh;border-radius:10px}
+#lb button{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));right:16px;background:#fff;border:0;border-radius:99px;padding:8px 14px;cursor:pointer;font-weight:700}
+.cform{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-bottom:16px}.cform input[type=text]{background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:11px 12px;font-family:inherit;font-size:14px;min-width:0}.cform button{background:var(--accent);color:var(--on);border:0;border-radius:10px;font-weight:700;cursor:pointer;padding:11px 12px;font-family:inherit}.certs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}.cert{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:15px;overflow:hidden;cursor:pointer;color:var(--text);text-decoration:none;display:block}.cert:hover{border-color:var(--accent)}.cert .th{aspect-ratio:4/3;background:var(--bg);display:flex;align-items:center;justify-content:center;font-size:40px}.cert .th img{width:100%;height:100%;object-fit:cover}.cert .tx{padding:14px 16px}.cert .tx strong{display:block;font-size:16px}.cert .tx span{color:var(--muted);font-size:13px}.cert .del{position:absolute;right:8px;top:8px;background:rgba(0,0,0,.65);color:#fff;border:0;border-radius:50%;width:28px;height:28px;cursor:pointer}.ig{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.ep{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:20px 22px;transition:border-color .2s}.ep:hover,.ep[open]{border-color:var(--accent)}.ep summary{cursor:pointer;list-style:none}.ep summary::-webkit-details-marker{display:none}.ep h3{font-size:20px;margin:10px 0 6px}.ep .fmt{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}.ep .st{font-size:11px;border:1px solid var(--line);border-radius:99px;padding:2px 9px;color:var(--muted);margin-left:8px;letter-spacing:0;text-transform:none}.ep .st.main{background:var(--accent);color:var(--on);border-color:var(--accent)}.ep p{margin:0;color:var(--muted);font-size:15px}.ep .more{margin-top:14px;padding-top:14px;border-top:1px solid var(--line);color:var(--text);font-size:14px}.ep .more b{color:var(--accent)}.ep .hint{display:block;margin-top:10px;font-size:12px;color:var(--muted)}.ep[open] .hint{display:none}.ep.soon{border-style:dashed;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--muted)}@media(max-width:620px){.ig{grid-template-columns:1fr}}
+.pod .lbl{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}.pod .lbl.also{color:var(--muted)}h2.big{font-size:clamp(30px,6vw,52px);line-height:1.05;letter-spacing:-.04em;text-transform:none;color:var(--text);margin:0 0 22px;max-width:700px}.roles p{font-size:clamp(16px,2.2vw,19px);color:var(--sub);max-width:680px;margin:0 0 14px}.roles p.fin{color:var(--accent);font-weight:700}
+.watch{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:20px}.watch .cta{margin-top:0}.watch .soonnote{font-size:14px;font-style:italic;color:var(--muted);opacity:.8}.reeltitle{font-size:20px;font-weight:700;letter-spacing:-.02em;margin:22px 0 0}.reeltitle+.watch{margin-top:10px}
+footer{padding-top:28px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:12px}
+@media(max-width:620px){main{padding:18px 17px 45px}.top{padding-bottom:25px}.hero{padding:30px 0 38px}.grid{grid-template-columns:1fr}.card{min-height:auto}.pod{min-width:100%}section{padding:32px 0}.gal{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<main>
+  <div class="top"><span><i class="dot"></i>Personal pitch · Riseway Studio</span><span>Creative • Events • Media</span></div>
+  <header class="hero">
+    <div class="eyebrow">Hey, I’m Prasad Kumar Panda</div>
+    <h1>I like making<br>things happen.</h1>
+    <p>Interested in content, people and live events. I want to turn ideas into content—and be part of the action behind it.</p>
+    <div class="tags" id="skills"></div>
+    <a class="cta" href="#work">See my work ↓</a>
+  </header>
+
+  <section>
+    <h2>What I bring</h2>
+    <div class="grid">
+      <article class="card"><div class="number">01 / CREATE</div><h3>Shoot & capture</h3><p>Reels, event moments, highlights and behind-the-scenes footage.</p></article>
+      <article class="card"><div class="number">02 / EDIT</div><h3>Make it engaging</h3><p>Basic video editing, content ideas and a willingness to improve.</p></article>
+      <article class="card"><div class="number">03 / CONNECT</div><h3>On and off camera</h3><p>Comfortable presenting, interviewing and interacting with people.</p></article>
+      <article class="card"><div class="number">04 / SUPPORT</div><h3>Make events work</h3><p>Experience with event tech, music, videos and slideshows at Animetro.</p></article>
+    </div>
+  </section>
+
+  <section id="work">
+    <h2>My work</h2>
+    <div class="bar">
+      <div class="filters" id="filters">
+        <button class="tag on" data-f="all">All</button><button class="tag" data-f="image">Photos</button><button class="tag" data-f="video">Videos</button>
+      </div>
+      <span class="note" id="count"></span>
+    </div>
+    <div class="gal" id="gal"></div>
+    <p class="reeltitle">A fun challenge with strangers</p>
+    <div class="watch"><a class="cta" href="https://www.instagram.com/reel/DhOPFP7Syrh/?utm_source=ig_web_copy_link&hvrq=NTc4MTIwNjQ2YQ==" target="_blank" rel="noopener">Watch on Instagram ↗</a><span class="soonnote">more incoming…</span></div>
+  </section>
+
+  <section id="certs" hidden>
+    <h2>Certificates</h2>
+    <div class="certs" id="clist"></div>
+  </section>
+
+  <section>
+    <h2>Where I’d love to contribute · three pods</h2>
+    <div class="pods">
+      <button class="pod" data-pod="creative"><span class="lbl">Primary interest</span><strong>Pod 01 · Creative</strong><span>Content creation, video shooting, editing, reels and creative ideas.</span></button>
+      <button class="pod" data-pod="live"><span class="lbl">Primary interest</span><strong>Pod 02 · Live & Local</strong><span>FunHub, Animetro, event coverage, backstage work and event media.</span></button>
+      <button class="pod" data-pod="backbone"><span class="lbl also">Eager to learn</span><strong>Pod 03 · Growth & Backbone</strong><span>I want to learn how things are done internally, execute them the same way once I’ve learned, and add value wherever I can.</span></button>
+    </div>
+    <p class="note" id="podnote">Tap a pod to see what I’d make for it.</p>
+  </section>
+
+  <section class="roles">
+    <h2 class="big">More than one role. One team.</h2>
+    <p>I’m interested in contributing across all three pods.</p>
+    <p>My primary interests are content creation and event execution. I also want to learn how things are done internally, execute them the way I’ve learned and add value where I can.</p>
+    <p>I want to understand how the studio operates, help wherever needed and take responsibility beyond just my assigned role.</p>
+    <p class="fin">I’m here to contribute, experiment and grow with the team.</p>
+  </section>
+
+  <section id="instagram">
+    <h2>Planned on Instagram</h2>
+    <div class="ig">
+      <details class="ep"><summary><span class="fmt">Interview series<span class="st main">Flagship</span></span><h3>Known the Dumb Facts</h3><p>Quick, fun interviews where people react to surprising and silly facts on camera.</p><span class="hint">Tap for the format ↓</span></summary><div class="more"><b>Format:</b> short reel, 30–45 seconds.<br><b>Flow:</b> ask a guest a quirky question, let them guess, then reveal the fact and capture the reaction.<br><b>Where:</b> events, campuses and street interviews around Odisha.</div></details>
+      <details class="ep"><summary><span class="fmt">Quiz reel<span class="st main">Flagship</span></span><h3>Guess the Movie by Famous Dialogue</h3><p>A famous dialogue plays and the audience guesses the movie in the comments.</p><span class="hint">Tap for the format ↓</span></summary><div class="more"><b>Format:</b> reel with the dialogue as audio and a countdown timer.<br><b>Flow:</b> post the clue, let guesses roll in, then reveal the answer in a follow-up reel or story.<br><b>Variations:</b> regional films, anime, and a live version at events.</div></details>
+      <details class="ep"><summary><span class="fmt">Quiz series<span class="st">Idea</span></span><h3>Anime Quiz Corner</h3><p>Rapid-fire anime trivia, a natural fit with the Animetro crowd.</p><span class="hint">Tap for the format ↓</span></summary><div class="more"><b>Format:</b> on-ground quiz with fans, small prizes and quick reactions.<br><b>Flow:</b> each round gets its own reel, with a leaderboard story at the end.</div></details>
+      <details class="ep"><summary><span class="fmt">Behind the scenes<span class="st">Idea</span></span><h3>Behind the Event</h3><p>Setup, rehearsals and the chaos before the lights go on.</p><span class="hint">Tap for the format ↓</span></summary><div class="more"><b>Format:</b> day-in-the-life reels from event prep to showtime.<br><b>Flow:</b> follow the team, the tech and the music as an event comes together.</div></details>
+      <details class="ep"><summary><span class="fmt">Recap<span class="st">Idea</span></span><h3>60-Second Event Recap</h3><p>The whole vibe of an event in one tight highlight reel.</p><span class="hint">Tap for the format ↓</span></summary><div class="more"><b>Format:</b> fast-cut reel posted within 24 hours of the event.<br><b>Flow:</b> crowd, stage, reactions and one standout moment.</div></details>
+      <details class="ep"><summary><span class="fmt">Profile series<span class="st">Idea</span></span><h3>Creator Spotlight</h3><p>Short profiles and collabs with interesting local creators.</p><span class="hint">Tap for the format ↓</span></summary><div class="more"><b>Format:</b> mini-interview plus a day of their work.<br><b>Flow:</b> introduce them, show what they make, and end with a collab shoutout.</div></details>
+      <div class="ep soon">And many more on the way ✨</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>What I’d like to create</h2>
+    <div class="grid" id="ideas">
+      <article class="card" data-p="creative"><h3>Behind the scenes</h3><p>The people, preparation and moments audiences don’t usually see.</p></article>
+      <article class="card" data-p="live"><h3>Event stories</h3><p>Reels, highlights and quick recaps that capture the vibe.</p></article>
+      <article class="card" data-p="live"><h3>Crowd connect</h3><p>Quick interviews, reactions and fun interactions.</p></article>
+      <article class="card" data-p="creative"><h3>Creator features</h3><p>Short profiles and collaborations with interesting people.</p></article>
+    </div>
+  </section>
+
+  <section style="border:0;padding-bottom:10px">
+    <div class="callout">
+      <h2>What I’m looking for</h2>
+      <p>A chance to learn by doing, take ownership, bring ideas to life and become someone the team can count on.</p>
+    </div>
+  </section>
+  <footer><span>Prasad Kumar Panda</span><span>Let’s create something worth watching.</span></footer>
+</main>
+<div id="lb"><button id="lbx">Close ✕</button><div id="lbc"></div></div>
+
+<script>
+/* ===== EDIT THESE LISTS ===== 
+   Put files in the "images" folder, then add a line per item.
+   Gallery: {type:"image", src:"images/photo1.jpg"}  or  {type:"video", src:"images/reel1.mp4"}
+   Certificates: {title:"Certificate name", issuer:"Issued by", year:"2025", src:"images/cert1.jpg"}  (src can be .jpg, .png or .pdf) */
+var GALLERY=[
+  // {type:"image", src:"images/photo1.jpg"},
+  // {type:"video", src:"images/reel1.mp4"},
+];
+var CERTS=[
+  // {title:"Certificate name", issuer:"Issued by", year:"2025", src:"images/cert1.jpg"},
+];
+/* ===== END ===== */
+
+var filter="all";
+var $=function(i){return document.getElementById(i)};
+["Video shooting","Basic editing","On-camera","Event experience"].forEach(function(s){var t=document.createElement("span");t.className="tag";t.textContent=s;$("skills").appendChild(t)});
+
+function render(){
+  var g=$("gal");g.textContent="";
+  var list=GALLERY.filter(function(i){return filter==="all"||i.type===filter});
+  $("count").textContent=GALLERY.length?GALLERY.length+" item"+(GALLERY.length===1?"":"s"):"";
+  list.forEach(function(it){
+    var b=document.createElement("div");b.className="item";b.tabIndex=0;
+    var m=document.createElement(it.type==="video"?"video":"img");
+    m.src=it.src;if(it.type==="video"){m.muted=true;m.preload="metadata";m.playsInline=true}else{m.alt="Photo";m.loading="lazy"}
+    var bd=document.createElement("span");bd.className="badge";bd.textContent=it.type==="video"?"▶ Video":"Photo";
+    b.appendChild(m);b.appendChild(bd);
+    b.onclick=function(){open(it.type,it.src)};
+    b.onkeydown=function(ev){if(ev.key==="Enter")open(it.type,it.src)};
+    g.appendChild(b);
+  });
+}
+function open(type,src){
+  var c=$("lbc");c.textContent="";
+  var m=document.createElement(type==="video"?"video":"img");m.src=src;
+  if(type==="video"){m.controls=true;m.autoplay=true;m.playsInline=true}
+  c.appendChild(m);$("lb").classList.add("open");
+}
+function closeLb(){$("lb").classList.remove("open");$("lbc").textContent=""}
+$("lbx").onclick=closeLb;$("lb").onclick=function(e){if(e.target.id==="lb")closeLb()};
+document.addEventListener("keydown",function(e){if(e.key==="Escape")closeLb()});
+
+$("filters").onclick=function(e){var f=e.target.dataset&&e.target.dataset.f;if(!f)return;filter=f;
+  Array.prototype.forEach.call($("filters").children,function(b){b.classList.toggle("on",b.dataset.f===f)});render()};
+
+var podText={creative:"Creative pod: reels, behind-the-scenes shoots and creator features.",live:"Live & Local pod: event stories, crowd interviews and on-ground coverage.",backbone:"Growth & Backbone pod: learning how the studio runs internally, then executing it the same way and adding value where I can."};
+Array.prototype.forEach.call(document.querySelectorAll(".pod"),function(p){p.onclick=function(){
+  var k=p.dataset.pod,was=p.classList.contains("on");
+  Array.prototype.forEach.call(document.querySelectorAll(".pod"),function(x){x.classList.remove("on")});
+  Array.prototype.forEach.call(document.querySelectorAll("#ideas .card"),function(c){c.style.opacity="1"});
+  if(was){$("podnote").textContent="Tap a pod to see what I’d make for it.";return}
+  p.classList.add("on");$("podnote").textContent=podText[k];
+  Array.prototype.forEach.call(document.querySelectorAll("#ideas .card"),function(c){c.style.opacity=(k==="backbone"||c.dataset.p===k)?"1":".35"});
+}});
+
+function renderCerts(){
+  var l=$("clist");l.textContent="";
+  CERTS.forEach(function(c){
+    var pdf=/\.pdf$/i.test(c.src);
+    var a=document.createElement(pdf?"a":"div");a.className="cert";
+    if(pdf){a.href=c.src;a.target="_blank";a.rel="noopener"}else{a.onclick=function(){open("image",c.src)}}
+    var th=document.createElement("div");th.className="th";
+    if(pdf){th.textContent="📄"}else{var im=document.createElement("img");im.src=c.src;im.alt=c.title||"Certificate";im.loading="lazy";th.appendChild(im)}
+    var tx=document.createElement("div");tx.className="tx";
+    var s=document.createElement("strong");s.textContent=c.title||"Certificate";
+    var p=document.createElement("span");p.textContent=[c.issuer,c.year].filter(Boolean).join(" · ")+(pdf?" · PDF":"");
+    tx.appendChild(s);tx.appendChild(p);a.appendChild(th);a.appendChild(tx);
+    l.appendChild(a);
+  });
+}
+if(!GALLERY.length){document.querySelector("#work .bar").style.display="none";$("gal").style.display="none"}
+if(CERTS.length){$("certs").hidden=false;renderCerts()}
+render();
+</script>
+</body>
+</html>
